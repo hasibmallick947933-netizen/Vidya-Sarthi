@@ -1,0 +1,33 @@
+services:
+  - type: web
+    name: vidya-sarthi-backend
+    runtime: node
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build:packages && npm run build:backend
+    startCommand: npm run start --workspace=@vidya-sarthi/backend
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 4000
+      - key: MONGODB_URI
+        sync: false
+      - key: MONGODB_DB_NAME
+        value: vidya_sarthi
+      - key: CORS_ORIGINS
+        sync: false
+      - key: FIREBASE_PROJECT_ID
+        sync: false
+      - key: FIREBASE_CLIENT_EMAIL
+        sync: false
+      - key: FIREBASE_PRIVATE_KEY
+        sync: false
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false
+      - key: GEOFENCE_MAX_RADIUS_METERS
+        value: 250

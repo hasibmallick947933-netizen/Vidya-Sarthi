@@ -1,0 +1,29 @@
+{
+  "name": "vidya-sarthi",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Vidya Sarthi — Cross-platform Home Tuition Management & Teacher Discovery Platform",
+  "workspaces": [
+    "packages/*",
+    "backend",
+    "apps/*"
+  ],
+  "scripts": {
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "build:packages": "npm run build --workspace=@vidya-sarthi/config && npm run build --workspace=@vidya-sarthi/shared && npm run build --workspace=@vidya-sarthi/ui",
+    "build:backend": "npm run build --workspace=@vidya-sarthi/backend",
+    "build:web": "npm run build --workspace=@vidya-sarthi/web",
+    "dev:backend": "npm run dev --workspace=@vidya-sarthi/backend",
+    "dev:web": "npm run dev --workspace=@vidya-sarthi/web",
+    "dev:mobile": "npm run start --workspace=@vidya-sarthi/mobile"
+  },
+  "devDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}

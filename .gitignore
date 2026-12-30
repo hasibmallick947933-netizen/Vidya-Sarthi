@@ -1,0 +1,26 @@
+node_modules/
+dist/
+.next/
+.expo/
+build/
+android/
+ios/
+coverage/
+*.tsbuildinfo
+
+# Secrets & local environment files
+.env
+.env.local
+.env.*.local
+**/.env
+**/.env.*
+!.env.example
+*firebase-adminsdk*.json
+google-services.json
+**/google-services.json
+
+# OS, logs & temporary root downloads
+.DS_Store
+*.log
+Gemini_Generated_*
+Home-Tutor.webp

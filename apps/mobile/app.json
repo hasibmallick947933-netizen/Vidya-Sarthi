@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Vidya Sarthi",
+    "slug": "vidya-sarthi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/app-icon.jpg",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/vidya-sarthi-logo.jpg",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.vidyasarthi.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Vidya Sarthi requires camera access to capture tuition session verification selfies.",
+        "NSLocationWhenInUseUsageDescription": "Vidya Sarthi requires location access to verify attendance proximity and discover nearby teachers.",
+        "NSMicrophoneUsageDescription": "Vidya Sarthi records tuition audio only after explicit multi-party consent."
+      }
+    },
+    "android": {
+      "package": "com.vidyasarthi.app",
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/app-icon.jpg",
+        "backgroundColor": "#005AC2"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.POST_NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      "expo-font",
+      "expo-secure-store"
+    ]
+  }
+}
